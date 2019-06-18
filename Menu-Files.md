@@ -252,3 +252,8 @@ This is the result: <br>
 <p align="center">
   <img src="https://media.giphy.com/media/RN7fpFW5BLM18wtyUB/giphy.gif">
 </p>
+
+# Next Step
+Congratulations, you made your first menu! The next page will teach you how to open it in-game!
+
+<h2 align="center">[[Next Page|Commands and Permissions]]</h>
