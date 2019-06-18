@@ -10,4 +10,5 @@ After your server finished loading the plugin, a new folder called "MenuLib" sho
 Inside the config file, you can toggle the animations feature. If you're not planning to use animations in any of your menus, keep this feature disabled for better performance. However, if you want to use animations, you'll have to set the field `support-animations` to `true`.
 
 ## Next Step
-Congratulations, You finished installing MenuLib! Go to the next page to learn how to make your first menu!
+Congratulations, You finished installing MenuLib! Go to the next page to learn how to make your first menu! <br>
+[Next Page](Menu Files)
