@@ -44,10 +44,10 @@ Example:
 ```
 ticks: 3
 frames:
-  - item: PINK_STAINED_GLASS_PANE
-  - item: MAGENTA_STAINED_GLASS_PANE
-  - item: PURPLE_STAINED_GLASS_PANE
-  - item: MAGENTA_STAINED_GLASS_PANE
+  - material: PINK_STAINED_GLASS_PANE
+  - material: MAGENTA_STAINED_GLASS_PANE
+  - material: PURPLE_STAINED_GLASS_PANE
+  - material: MAGENTA_STAINED_GLASS_PANE
 ```
 
 ## Menu Component Objects:
