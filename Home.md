@@ -8,3 +8,4 @@ The following page will teach you how to set up the plugin on your server and ma
 
 ## For Developers
 The following page will teach you how to hook into my plugin or build it inside your project, and how to make your first menu with code!
+<h3 align="center">[[For Developers|Hooking into MenuLib]]</h>
