@@ -26,3 +26,5 @@ new MenuListener(this);
 
 # Next Step
 Try to compile and run your plugin. If everything works, you're ready to start making menus! Go to the next page to learn how to make menus with code.
+
+<h2 align="center">[[Next Page|Coding Menus]]</h>
